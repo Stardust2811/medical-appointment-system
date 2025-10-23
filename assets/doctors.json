@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "name": "Иван Иванов",
+    "specialty": "Терапевт",
+    "description": "Опытный терапевт с 10-летним стажем.",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": 2,
+    "name": "Мария Петрова",
+    "specialty": "Офтальмолог",
+    "description": "Профессиональный офтальмолог.",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": 3,
+    "name": "Анна Гулобова",
+    "specialty": "Лор",
+    "description": "Специалист в области ушных заболеваний.",
+    "imageUrl": "",
+    "isFavorite": false
+  },
+  {
+    "id": 4,
+    "name": "Андрей Смирнов",
+    "specialty": "Психиатр",
+    "description": "Специалист в области психиатрии.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 5,
+    "name": "Андрей Пимкин",
+    "specialty": "Стоматолог",
+    "description": "Специалист в области стоматологии.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 6,
+    "name": "Виолетта Шеко",
+    "specialty": "Уролог",
+    "description": "Специалист в области профилактики заболеваний мочевой и половой системы.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 7,
+    "name": "Рената Даянова",
+    "specialty": "Гинеколог",
+    "description": "Специалист в области гинекологии.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 8,
+    "name": "Ангелина Смирнова",
+    "specialty": "Кардиолог",
+    "description": "Специализируется на сердечно-сосудистых заболеваниях.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 9,
+    "name": "Марина Смирнова",
+    "specialty": "Акушер-гинеколог",
+    "description": "Занимается здоровьем женщин во время беременности, родов и послеродового периода.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 10,
+    "name": "Саша Смирнова",
+    "specialty": "Невролог",
+    "description": "Специализируется на диагностике и лечении заболеваний нервной системы.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 11,
+    "name": "Арина Смирнова",
+    "specialty": "Онколог",
+    "description": "Специализируется на диагностике и лечении рака.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 12,
+    "name": "Алина Смирнова",
+    "specialty": "Эндокринолог",
+    "description": "Специалист по эндокринной системе и гормональным нарушениям.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 13,
+    "name": "Карина Смирнова",
+    "specialty": "Аллерголог",
+    "description": "Диагностика и лечение аллергических реакций.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 14,
+    "name": "Сарина Смирнова",
+    "specialty": "Ревматолог",
+    "description": "Диагностика и лечение заболеваний суставов, мышц и соединительной ткани.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 15,
+    "name": "Сардина Смирнова",
+    "specialty": "Гастроэнтеролог",
+    "description": "Специализируется на желудочно-кишечном тракте.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 16,
+    "name": "Калина Смирнова",
+    "specialty": "Инфекционист",
+    "description": "Диагностика и лечение инфекций.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 17,
+    "name": "Гелина Смирнова",
+    "specialty": "Валеолог",
+    "description": "Поддержание здоровья, правильное питание, полезные привычки.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 18,
+    "name": "Малина Смирнова",
+    "specialty": "Дерматолог",
+    "description": "Специалист по кожным заболеваниям и уходу за кожей.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 19,
+    "name": "Терпила Смирнова",
+    "specialty": "Диетолог",
+    "description": "Разработка программ питания для пациентов.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 20,
+    "name": "София Смирнова",
+    "specialty": "Эпидемиолог",
+    "description": "Изучает распространение инфекций и их предотвращение.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 21,
+    "name": "Ахин Смирнова",
+    "specialty": "Косметолог",
+    "description": "Уход за кожей и лечение кожных заболеваний.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 22,
+    "name": "Курина Смирнова",
+    "specialty": "Психофизиолог",
+    "description": "Изучает взаимодействие мозга и организма.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 23,
+    "name": "Сахалина Смирнова",
+    "specialty": "Оптометрист",
+    "description": "Подбор очков и контактных линз.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 24,
+    "name": "Луна Смирнова",
+    "specialty": "Биофармаколог",
+    "description": "Изучает воздействие медикаментов на организм человека.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 25,
+    "name": "Марсина Смирнова",
+    "specialty": "Андролог",
+    "description": "Заболевания мужской половой системы.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 26,
+    "name": "Землина Смирнова",
+    "specialty": "Врач-кибернетик",
+    "description": "Разрабатывает компьютерные программы для здравоохранения.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 27,
+    "name": "Анарина Смирнова",
+    "specialty": "Молекулярный диетолог",
+    "description": "Подбор питания по ДНК пациента.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 28,
+    "name": "Роксана Смирнова",
+    "specialty": "Сексолог",
+    "description": "Сексуальная жизнь и психологические аспекты.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 29,
+    "name": "Оксана Смирнова",
+    "specialty": "Травматолог",
+    "description": "Лечение травм и повреждений.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 30,
+    "name": "Екатерина Смирнова",
+    "specialty": "Венеролог",
+    "description": "Диагностика и лечение инфекций, передающихся половым путём.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 31,
+    "name": "Хорина Смирнова",
+    "specialty": "Вирусолог",
+    "description": "Изучает вирусы и вызываемые ими болезни.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 32,
+    "name": "Леонида Смирнова",
+    "specialty": "Нефролог",
+    "description": "Заболевания почек.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 33,
+    "name": "Полина Смирнова",
+    "specialty": "Паразитология",
+    "description": "Изучает паразитов и методы борьбы с ними.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 34,
+    "name": "Аналина Ананисенко",
+    "specialty": "Гигиена детей и подростков",
+    "description": "Специалист в области гигиены и профилактики заболеваний у молодёжи.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 35,
+    "name": "Зорина Смирнова",
+    "specialty": "Гериатрия",
+    "description": "Здоровье пожилых людей.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 36,
+    "name": "Дарина Смирнова",
+    "specialty": "Гематология",
+    "description": "Изучает кровь и её заболевания.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 37,
+    "name": "Даша Смирнова",
+    "specialty": "Водолазная медицина",
+    "description": "Медицинское обслуживание под водой.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 38,
+    "name": "Даша Хромова",
+    "specialty": "Иммунолог",
+    "description": "Изучает работу иммунной системы.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 39,
+    "name": "Милана Хромова",
+    "specialty": "Проктолог",
+    "description": "Заболевания толстой и прямой кишки.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  },
+  {
+    "id": 40,
+    "name": "Милена Хромова",
+    "specialty": "Гепатолог",
+    "description": "Заболевания печени.",
+    "imageUrl": "https://example.com/image1.jpg ",
+    "isFavorite": false
+  }
+]
