@@ -1,16 +1,48 @@
-# flutter_web_1
+# Medical Appointment System
 
-A new Flutter project.
+<div align="center">
 
-## Getting Started
+![Flutter](https://img.shields.io/badge/Flutter-3.0+-blue.svg)
+![Dart](https://img.shields.io/badge/Dart-2.17+-blue.svg)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-lightgrey.svg)
 
-This project is a starting point for a Flutter application.
+Система записи на прием в медицинское учреждение
 
-A few resources to get you started if this is your first Flutter project:
+[Установка](#-установка) • [Использование](#-использование) • [Лицензия](#-лицензия)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+</div>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## О проекте
+
+Medical Appointment System - это мобильное приложение на Flutter для управления записями пациентов в медицинских учреждениях. Приложение предоставляет удобный интерфейс для пациентов и административный функционал для медперсонала.
+
+### Основные возможности
+
+#### Для пациентов:
+- Просмотр списка врачей с пагинацией
+- Добавление врачей в избранное
+- Запись на прием с выбором даты и времени
+- Детальная информация о врачах
+
+#### Для администраторов:
+- Система уведомлений о новых записях
+- Просмотр всех записей
+- Мониторинг популярных врачей
+- Управление расписанием
+
+## Быстрый старт
+
+### Предварительные требования
+
+- Flutter SDK 3.0.0 или выше
+- Dart 2.17.0 или выше
+- Android Studio / VS Code
+- Эмулятор или физическое устройство
+
+### Установка
+
+1. Клонирование репозитория
+   ```bash
+   git clone https://github.com/Stardust2811/medical-appointment-system.git
+   cd medical-appointment-system
